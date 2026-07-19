@@ -1,0 +1,9 @@
+package com.flipkart.dto.request;
+
+public class AddInventoryRequestDTO {
+
+	private int productId;
+	private int sellerId;
+	private int quantity;
+	private int warehouseId;
+}

@@ -1,0 +1,5 @@
+package com.flipkart.service.intefaces;
+
+public class InventoryService {
+
+}
